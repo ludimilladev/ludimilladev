@@ -44,6 +44,12 @@ Tenho interesse especial em engenharia de software e automações com inteligên
 | [Telegram Expense Bot](https://github.com/ludimilladev/telegram-expense-bot) | Controle financeiro conversacional com extração de dados por IA, validação determinística e integração com Google Sheets. | n8n, JavaScript, Docker, LLM |
 | [Financial Controller API](https://github.com/ludimilladev/financial-controller-api) | API REST para gerenciamento de finanças pessoais. | Python, FastAPI, MongoDB |
 
+## Projetos para clientes
+
+**[AESA Online](https://aesaonline.com.br)** — Sistema web desenvolvido para um cliente real, voltado à organização e disponibilização de um acervo digital, com integração de banco de dados e implantação em produção.
+
+[Acessar projeto online](https://aesaonline.com.br) · Código-fonte privado.
+
 ## Em desenvolvimento
 
 [Barber Scheduling API](https://github.com/ludimilladev/barber-scheduling-api) — API de gerenciamento de agendamentos em desenvolvimento, com melhorias planejadas na arquitetura e na camada de dados.
