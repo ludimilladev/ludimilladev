@@ -42,6 +42,12 @@ I'm a Computer Science student at Fluminense Federal University (UFF), Brazil, f
 | [Telegram Expense Bot](https://github.com/ludimilladev/telegram-expense-bot) | Conversational expense tracking with AI-assisted extraction, deterministic validation and Google Sheets integration. | n8n, JavaScript, Docker, LLM |
 | [Financial Controller API](https://github.com/ludimilladev/financial-controller-api) | REST API for personal financial management. | Python, FastAPI, MongoDB |
 
+## Client projects
+
+**[AESA Online](https://aesaonline.com.br)** — Web application developed for a real client to organize and provide access to a digital collection, with database integration and production deployment.
+
+[Visit live project](https://aesaonline.com.br) · Private source code.
+
 ## Work in progress
 
 [Barber Scheduling API](https://github.com/ludimilladev/barber-scheduling-api) — appointment management API under development, with planned architectural and database improvements.
