@@ -1,12 +1,16 @@
-# Hi, I'm Ludimilla Duarte
+**Português** | [English](README.en.md)
 
-**Computer Science Student · Back-end Development**
+# Olá, sou Ludimilla Duarte
 
-I'm a Computer Science student at Fluminense Federal University (UFF), Brazil, focused on back-end development, REST APIs and AI-powered automation. I enjoy understanding how systems work and building practical solutions to real-world problems.
+**Back-end Developer | Ciência da Computação — UFF**
 
-## Tech stack
+Sou estudante de Ciência da Computação na Universidade Federal Fluminense (UFF), com foco em desenvolvimento back-end, construção de APIs REST, bancos de dados e integração de sistemas.
 
-**Languages**
+Tenho interesse especial em engenharia de software e automações com inteligência artificial, buscando desenvolver soluções práticas, confiáveis e bem estruturadas.
+
+## Tecnologias
+
+**Linguagens**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -20,35 +24,38 @@ I'm a Computer Science student at Fluminense Federal University (UFF), Brazil, f
 ![Express](https://img.shields.io/badge/Express-404040?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**Databases**
+**Bancos de dados**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Tools & automation**
+**Ferramentas e automação**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Featured projects
+## Projetos em destaque
 
-| Project | Description | Technologies |
+| Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| [Telegram Expense Bot](https://github.com/ludimilladev/telegram-expense-bot) | Conversational expense tracking with AI-assisted extraction, deterministic validation and Google Sheets integration. | n8n, JavaScript, Docker, LLM |
-| [Barber Scheduling API](https://github.com/ludimilladev/barber-scheduling-api) | REST API for managing appointments, customers and services. | Python, FastAPI, SQLAlchemy, SQLite |
-| [Financial Controller API](https://github.com/ludimilladev/financial-controller-api) | REST API for personal financial management. | Python, FastAPI, MongoDB |
+| [Telegram Expense Bot](https://github.com/ludimilladev/telegram-expense-bot) | Controle financeiro conversacional com extração de dados por IA, validação determinística e integração com Google Sheets. | n8n, JavaScript, Docker, LLM |
+| [Financial Controller API](https://github.com/ludimilladev/financial-controller-api) | API REST para gerenciamento de finanças pessoais. | Python, FastAPI, MongoDB |
 
-## Currently learning
+## Em desenvolvimento
 
-- Software architecture and design patterns
-- Data structures and algorithms
-- Relational database design and SQL
-- AI integration and intelligent automation
+[Barber Scheduling API](https://github.com/ludimilladev/barber-scheduling-api) — API de gerenciamento de agendamentos em desenvolvimento, com melhorias planejadas na arquitetura e na camada de dados.
 
-## Connect with me
+## Atualmente estudando
+
+- Arquitetura de software e padrões de projeto
+- Estruturas de dados e algoritmos
+- Modelagem de bancos relacionais e SQL
+- Integração de IA e automações inteligentes
+
+## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ludimilla%20Duarte-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ludimilla-duarte/)
