@@ -41,6 +41,7 @@ I'm a Computer Science student at Fluminense Federal University (UFF), Brazil, f
 | --- | --- | --- |
 | [Telegram Expense Bot](https://github.com/ludimilladev/telegram-expense-bot) | Conversational expense tracking with AI-assisted extraction, deterministic validation and Google Sheets integration. | n8n, JavaScript, Docker, LLM |
 | [Financial Controller API](https://github.com/ludimilladev/financial-controller-api) | REST API for personal financial management. | Python, FastAPI, MongoDB |
+| [Customer Service Analyzer](https://github.com/ludimilladev/customer-service-analyzer) | Pipeline for generating, storing and analyzing fictional customer service conversations, with SQL queries and metric reporting. | Python, SQLite, SQL |
 
 ## Client projects
 
