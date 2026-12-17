@@ -43,6 +43,7 @@ Tenho interesse especial em engenharia de software e automações com inteligên
 | --- | --- | --- |
 | [Telegram Expense Bot](https://github.com/ludimilladev/telegram-expense-bot) | Controle financeiro conversacional com extração de dados por IA, validação determinística e integração com Google Sheets. | n8n, JavaScript, Docker, LLM |
 | [Financial Controller API](https://github.com/ludimilladev/financial-controller-api) | API REST para gerenciamento de finanças pessoais. | Python, FastAPI, MongoDB |
+| [Customer Service Analyzer](https://github.com/ludimilladev/customer-service-analyzer) | Pipeline de geração, armazenamento e análise de conversas fictícias de atendimento, com consultas SQL e relatório de indicadores. | Python, SQLite, SQL |
 
 ## Projetos para clientes
 
