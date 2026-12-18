@@ -16,17 +16,40 @@ I'm particularly interested in software engineering and AI-powered automation. I
 
 ## Tech stack
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge)
+**Languages**
 
-**Back-end**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404040?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+<p>
+  <img src="./assets/stack/python.svg" alt="Python" title="Python" width="88">
+  <img src="./assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="88">
+  <img src="./assets/stack/c.svg" alt="C" title="C" width="88">
+  <img src="./assets/stack/sql.svg" alt="SQL" title="SQL" width="88">
+</p>
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+**Back-end**
 
-**Tools & automation**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<p>
+  <img src="./assets/stack/nodejs.svg" alt="Node.js" title="Node.js" width="88">
+  <img src="./assets/stack/express.svg" alt="Express" title="Express" width="88">
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="88">
+</p>
+
+**Databases**
+
+<p>
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="88">
+  <img src="./assets/stack/mongodb.svg" alt="MongoDB" title="MongoDB" width="88">
+  <img src="./assets/stack/mysql.svg" alt="MySQL" title="MySQL" width="88">
+  <img src="./assets/stack/sqlite.svg" alt="SQLite" title="SQLite" width="88">
+</p>
+
+**Tools & automation**
+
+<p>
+  <img src="./assets/stack/docker.svg" alt="Docker" title="Docker" width="88">
+  <img src="./assets/stack/git.svg" alt="Git" title="Git" width="88">
+  <img src="./assets/stack/n8n.svg" alt="n8n" title="n8n" width="88">
+  <img src="./assets/stack/linux.svg" alt="Linux" title="Linux" width="88">
+</p>
 
 ## Featured projects
 

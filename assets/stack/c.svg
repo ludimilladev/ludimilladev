@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="110" viewBox="0 0 106 110" role="img" aria-label="C">
+  <title>C</title>
+  <rect x="1" y="1" width="104" height="108" rx="16" fill="#141A32" stroke="#363B60" stroke-width="1.5"/>
+  <rect x="17" y="9" width="72" height="70" rx="13" fill="#F3F5FC" stroke="#93C5FD" stroke-opacity=".65" stroke-width="1.5"/>
+  <svg x="25" y="16" width="56" height="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#4B69A6" d="M125 50c-4-32-24-50-62-50C29 0 3 24 3 64c0 39 24 64 64 64 32 0 55-19 58-50H87c-2 11-8 20-20 20-21 0-24-16-24-33 0-23 8-35 22-35 13 0 20 7 22 20z" /></svg>
+  <text x="53" y="97" text-anchor="middle" fill="#F5F3FF" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600">C</text>
+</svg>

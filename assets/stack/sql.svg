@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="110" viewBox="0 0 106 110" role="img" aria-label="SQL">
+  <title>SQL</title>
+  <rect x="1" y="1" width="104" height="108" rx="16" fill="#141A32" stroke="#363B60" stroke-width="1.5"/>
+  <rect x="17" y="9" width="72" height="70" rx="13" fill="#F3F5FC" stroke="#A78BFA" stroke-opacity=".65" stroke-width="1.5"/>
+  <svg x="25" y="16" width="56" height="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><g fill="none" stroke="#7054B7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="64" cy="26" rx="42" ry="15" fill="#DDD4FE"/><path d="M22 26v71c0 9 19 16 42 16s42-7 42-16V26M22 49c0 9 19 16 42 16s42-7 42-16M22 73c0 9 19 16 42 16s42-7 42-16"/></g><circle cx="94" cy="99" r="4" fill="#7054B7"/></svg>
+  <text x="53" y="97" text-anchor="middle" fill="#F5F3FF" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600">SQL</text>
+</svg>
