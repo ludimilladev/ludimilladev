@@ -1,85 +1,82 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Ludimilla Duarte — Back-end Developer | Computer Science at UFF" width="100%">
-</p>
-
-<p align="center">
-  <b>Português</b> · <a href="./README.en.md">English</a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/ludimilla-duarte/"><img src="https://img.shields.io/badge/LinkedIn-Ludimilla%20Duarte-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" align="center"></a>
-</p>
-
-## Olá, sou Ludimilla Duarte!
-
-Sou estudante de Ciência da Computação na **Universidade Federal Fluminense (UFF)**, com foco em desenvolvimento back-end, APIs REST, bancos de dados e integração de sistemas.
-
-Tenho interesse especial por engenharia de software e automações com inteligência artificial. Gosto de transformar problemas reais em soluções práticas, confiáveis e bem estruturadas.
-
-## Minha stack
-
-**Linguagens**
-
 <p>
-  <img src="./assets/stack/python.svg" alt="Python" title="Python" width="88">
-  <img src="./assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="88">
-  <img src="./assets/stack/c.svg" alt="C" title="C" width="88">
-  <img src="./assets/stack/sql.svg" alt="SQL" title="SQL" width="88">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Ludimilla Duarte — Back-end Developer · Ciência da Computação, UFF">
 </p>
 
-**Back-end**
+**Português** · [English](README.en.md) · [LinkedIn](https://linkedin.com/in/ludimilla-duarte/)
 
-<p>
-  <img src="./assets/stack/nodejs.svg" alt="Node.js" title="Node.js" width="88">
-  <img src="./assets/stack/express.svg" alt="Express" title="Express" width="88">
-  <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="88">
-</p>
+## <img src="./assets/section-marker.svg" width="6" height="22" alt=""> Sobre mim
 
-**Bancos de dados**
+Estudante de Ciência da Computação na **Universidade Federal Fluminense (UFF)**, com foco em APIs REST, bancos de dados e automações com inteligência artificial. Gosto de transformar problemas reais em soluções confiáveis e bem estruturadas.
 
-<p>
-  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="88">
-  <img src="./assets/stack/mongodb.svg" alt="MongoDB" title="MongoDB" width="88">
-  <img src="./assets/stack/mysql.svg" alt="MySQL" title="MySQL" width="88">
-  <img src="./assets/stack/sqlite.svg" alt="SQLite" title="SQLite" width="88">
-</p>
+## <img src="./assets/section-marker.svg" width="6" height="22" alt=""> Tecnologias
 
-**Ferramentas e automação**
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Linguagens</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/python-dark.svg"><img src="./assets/technology/python-light.svg" width="73" alt="Python" title="Python"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/javascript-dark.svg"><img src="./assets/technology/javascript-light.svg" width="73" alt="JavaScript" title="JavaScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/c-dark.svg"><img src="./assets/technology/c-light.svg" width="73" alt="C" title="C"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/sql-dark.svg"><img src="./assets/technology/sql-light.svg" width="73" alt="SQL" title="SQL"></picture></td>
+    <td width="50%" valign="top"><b>Back-end</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/nodejs-dark.svg"><img src="./assets/technology/nodejs-light.svg" width="73" alt="Node.js" title="Node.js"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/fastapi-dark.svg"><img src="./assets/technology/fastapi-light.svg" width="73" alt="FastAPI" title="FastAPI"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/express-dark.svg"><img src="./assets/technology/express-light.svg" width="73" alt="Express" title="Express"></picture></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Bancos de dados</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/postgresql-dark.svg"><img src="./assets/technology/postgresql-light.svg" width="73" alt="PostgreSQL" title="PostgreSQL"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/mongodb-dark.svg"><img src="./assets/technology/mongodb-light.svg" width="73" alt="MongoDB" title="MongoDB"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/sqlite-dark.svg"><img src="./assets/technology/sqlite-light.svg" width="73" alt="SQLite" title="SQLite"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/mysql-dark.svg"><img src="./assets/technology/mysql-light.svg" width="73" alt="MySQL" title="MySQL"></picture></td>
+    <td width="50%" valign="top"><b>Ferramentas</b><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/docker-dark.svg"><img src="./assets/technology/docker-light.svg" width="73" alt="Docker" title="Docker"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/git-dark.svg"><img src="./assets/technology/git-light.svg" width="73" alt="Git" title="Git"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/n8n-dark.svg"><img src="./assets/technology/n8n-light.svg" width="73" alt="n8n" title="n8n"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/technology/linux-dark.svg"><img src="./assets/technology/linux-light.svg" width="73" alt="Linux" title="Linux"></picture></td>
+  </tr>
+</table>
 
-<p>
-  <img src="./assets/stack/docker.svg" alt="Docker" title="Docker" width="88">
-  <img src="./assets/stack/git.svg" alt="Git" title="Git" width="88">
-  <img src="./assets/stack/n8n.svg" alt="n8n" title="n8n" width="88">
-  <img src="./assets/stack/linux.svg" alt="Linux" title="Linux" width="88">
-</p>
+## <img src="./assets/section-marker.svg" width="6" height="22" alt=""> Projetos em destaque
 
-## Projetos em destaque
+<table>
+  <tr>
+    <td width="115" align="center" valign="middle"><img src="./assets/projects/customer-service.svg" width="104" alt=""></td>
+    <td valign="middle">
+      <b><a href="https://github.com/ludimilladev/customer-service-analyzer">Customer Service Analyzer</a></b><br>
+      Pipeline que analisa 500 conversas fictícias de atendimento e transforma dados em indicadores de negócio.<br>
+      <sub>Python · SQL · SQLite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="115" align="center" valign="middle"><img src="./assets/projects/telegram-expense.svg" width="104" alt=""></td>
+    <td valign="middle">
+      <b><a href="https://github.com/ludimilladev/telegram-expense-bot">Telegram Expense Bot</a></b><br>
+      Automação de gastos pelo Telegram com extração de dados por IA, validação determinística e integração com Google Sheets.<br>
+      <sub>n8n · JavaScript · Docker</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="115" align="center" valign="middle"><img src="./assets/projects/financial-controller.svg" width="104" alt=""></td>
+    <td valign="middle">
+      <b><a href="https://github.com/ludimilladev/financial-controller-api">Financial Controller API</a></b><br>
+      API REST para controle financeiro, gerenciamento de transações e acompanhamento de saldo.<br>
+      <sub>Python · FastAPI · MongoDB</sub>
+    </td>
+  </tr>
+</table>
 
-| Projeto | O que construí |
-| :--- | :--- |
-| **[Customer Service Analyzer](https://github.com/ludimilladev/customer-service-analyzer)** <br> `Python` · `SQLite` · `SQL` | Pipeline que gera 500 conversas fictícias de atendimento, carrega os dados em um banco e transforma consultas SQL em indicadores de negócio. |
-| **[Telegram Expense Bot](https://github.com/ludimilladev/telegram-expense-bot)** <br> `n8n` · `JavaScript` · `Docker` · `LLM` | Bot de controle financeiro com extração de dados por IA, validação determinística e integração com Google Sheets. |
-| **[Financial Controller API](https://github.com/ludimilladev/financial-controller-api)** <br> `Python` · `FastAPI` · `MongoDB` | Aplicação de finanças pessoais com API REST, gerenciamento de transações e acompanhamento de saldo. |
+## <img src="./assets/section-marker.svg" width="6" height="22" alt=""> Projeto para cliente
 
-### Projeto para cliente
+<table>
+  <tr>
+    <td width="115" align="center" valign="middle"><img src="./assets/projects/aesa-online.svg" width="104" alt=""></td>
+    <td valign="middle">
+      <b><a href="https://aesaonline.com.br">AESA Online</a></b><br>
+      Sistema web de acervo digital desenvolvido para um cliente real e implantado em produção.<br>
+      <sub>PHP · MySQL · HTML · CSS · JavaScript · Código-fonte privado</sub>
+    </td>
+  </tr>
+</table>
 
-**[AESA Online](https://aesaonline.com.br)** · Sistema web para organização e disponibilização de um acervo digital, desenvolvido para um cliente real e implantado em produção.
-
-[Acessar sistema](https://aesaonline.com.br) · Código-fonte privado.
+<details>
+<summary><b>Outros projetos e estudos</b></summary>
 
 ### Em desenvolvimento
 
 - **[Barber Scheduling API](https://github.com/ludimilladev/barber-scheduling-api):** API REST para gestão de barbearias, com FastAPI, SQLAlchemy e validação de dados.
 - **[Ledgerflow](https://github.com/ludimilladev/ledgerflow):** projeto de estudo dos fundamentos do Node.js, voltado ao processamento de transações.
 
-## Atualmente estudando
+### Atualmente estudando
 
-- Arquitetura de software e padrões de projeto
-- Estruturas de dados e algoritmos
-- Modelagem de bancos relacionais e SQL
-- Integração de IA e automações inteligentes
+Arquitetura de software e padrões de projeto · Estruturas de dados e algoritmos · Modelagem de bancos relacionais e SQL · Integração de IA e automações inteligentes
+
+</details>
 
 ---
 
-<p align="center">
-  <b>Aprendizado contínuo · Curiosidade ativa · Desenvolvimento back-end</b><br>
-  <a href="https://linkedin.com/in/ludimilla-duarte/">Vamos nos conectar no LinkedIn?</a>
-</p>
+[Vamos nos conectar no LinkedIn?](https://linkedin.com/in/ludimilla-duarte/)
