@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Ludimilla Duarte — Back-end Developer</title>
+  <desc id="desc">Dark indigo banner with a violet-to-cyan gradient, the name Ludimilla Duarte, and a decorative API terminal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1024"/>
+      <stop offset=".57" stop-color="#161B3B"/>
+      <stop offset="1" stop-color="#272052"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset=".5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#C4B5FD" stroke-opacity=".08"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect x="730" y="0" width="470" height="340" fill="url(#grid)"/>
+    <circle cx="1220" cy="-15" r="230" fill="#8B5CF6" opacity=".12"/>
+    <circle cx="1080" cy="444" r="268" fill="#22D3EE" opacity=".055"/>
+    <rect width="1200" height="5" fill="url(#accent)"/>
+    <path d="M0 337H1200" stroke="#A78BFA" stroke-opacity=".36" stroke-width="2"/>
+    <g font-family="monospace">
+      <rect x="56" y="43" width="225" height="34" rx="17" fill="#22264A" stroke="#625394"/>
+      <text x="72" y="65" fill="#E0D9FF" font-size="17">@ludimilladev</text>
+      <circle cx="255" cy="60" r="4" fill="#67E8F9"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="55" y="148" fill="#F8FAFC" font-size="63" font-weight="700" letter-spacing="-2">Ludimilla Duarte</text>
+      <text x="58" y="198" fill="#C4B5FD" font-size="30" font-weight="600">Back-end Developer</text>
+      <text x="58" y="229" fill="#D3D9EE" font-size="22">Computer Science · UFF</text>
+    </g>
+    <rect x="56" y="259" width="520" height="1.5" fill="#A78BFA" opacity=".35"/>
+    <g font-family="monospace" font-size="17" fill="#D4DEF7">
+      <text x="58" y="293">PYTHON</text><circle cx="131" cy="287" r="2.5" fill="#A78BFA"/>
+      <text x="147" y="293">NODE.JS</text><circle cx="231" cy="287" r="2.5" fill="#A78BFA"/>
+      <text x="247" y="293">SQL</text><circle cx="291" cy="287" r="2.5" fill="#67E8F9"/>
+      <text x="307" y="293">REST APIs</text>
+    </g>
+    <g transform="translate(760 64)">
+      <rect x="9" y="12" width="377" height="218" rx="14" fill="#090B1C" opacity=".45"/>
+      <rect width="377" height="218" rx="14" fill="#10162B" stroke="#7463B2" stroke-width="1.3"/>
+      <path d="M14 0H363Q377 0 377 14V40H0V14Q0 0 14 0" fill="#252846"/>
+      <circle cx="21" cy="20" r="5" fill="#FCA5A5"/>
+      <circle cx="40" cy="20" r="5" fill="#FCD34D"/>
+      <circle cx="59" cy="20" r="5" fill="#67E8F9"/>
+      <text x="356" y="25" text-anchor="end" font-family="monospace" font-size="15" fill="#C4B5FD">backend.log</text>
+      <g font-family="monospace" font-size="19">
+        <text x="23" y="81" fill="#67E8F9">GET</text><text x="70" y="81" fill="#E2E8F0">/api/v1</text><text x="350" y="81" text-anchor="end" fill="#86EFAC">200 OK</text>
+        <path d="M23 98H354" stroke="#353B5A"/>
+        <text x="23" y="129" fill="#A78BFA">01</text><text x="62" y="129" fill="#D5DBEF">services</text>
+        <text x="23" y="158" fill="#A78BFA">02</text><text x="62" y="158" fill="#D5DBEF">databases</text>
+        <text x="23" y="187" fill="#A78BFA">03</text><text x="62" y="187" fill="#D5DBEF">automation</text>
+        <g fill="#67E8F9"><circle cx="348" cy="123" r="4"/><circle cx="348" cy="152" r="4"/><circle cx="348" cy="181" r="4"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
